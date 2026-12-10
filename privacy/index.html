@@ -23,7 +23,7 @@
 
 <div class="wrap">
 <h1>Privacy notice</h1>
-<p class="meta"><span>Family notice, version 1.0</span><span>Last updated 2026-12-07</span></p>
+<p class="meta"><span>Family notice, version 1.1</span><span>Last updated 2026-12-10</span></p>
 <p class="lede">One notice for all Minastic apps: the rules we share, then a section for each app.</p>
 
 <ul class="toc" aria-label="On this page">
@@ -44,7 +44,7 @@
 <li>Each app has its own section below that lists exactly what it collects and why.</li>
 <li>You can see, export, correct and delete your data.</li>
 </ul>
-<p><strong>Health data:</strong> Minastic Lift keeps bodyweight, heart rate and calories on your phone only. Minastic Run, in its current testing version, works differently: its section says what it stores.</p>
+<p><strong>Health data:</strong> Minastic Lift keeps your bodyweight on your phone, and shows your heart rate and calories on your watch without storing or sending them. None of it reaches our servers. Minastic Run, in its current testing version, works differently: its section says what it stores.</p>
 </div>
 
 <h2 id="who">Who we are</h2>
@@ -56,12 +56,12 @@
 <ul>
 <li><strong>Contract</strong> (GDPR Art. 6(1)(b)): what the app needs to work for you, such as your account and your workouts.</li>
 <li><strong>Your consent</strong> (Art. 6(1)(a); for health data Art. 9(2)(a)): only where an app asks for it. You can say no, and you can withdraw it later.</li>
-<li><strong>Legal obligation</strong> (Art. 6(1)(c), Art. 7(1)): the record of what you agreed to.</li>
+<li><strong>Legal obligation</strong> (Art. 6(1)(c), Art. 7(1)): where an app asks for your consent, the record of when you gave it.</li>
 </ul>
 
 <h2 id="sharing">Who else receives data</h2>
 <ul>
-<li><strong>Supabase</strong> (database, sign-in, file storage): our processor, with storage in the EU. One database project serves all Minastic apps, and each app keeps its data in its own tables.</li>
+<li><strong>Supabase</strong> (database, sign-in, file storage): our processor, with storage in the EU. One database project serves all Minastic apps, and each app keeps its data in its own tables. Supabase's sign-in service also keeps its own sign-in logs, which include the IP address of your session; we do not use it to find out where you are.</li>
 <li><strong>Google</strong>: you can sign in with your Google account. Google handles the sign-in under its own privacy policy.</li>
 <li><strong>OpenFreeMap</strong> (Hungary, via Cloudflare), Minastic Run only: when the app shows a run map, it loads map tiles. This sends your IP address and the map area. No account data is sent.</li>
 </ul>
@@ -71,7 +71,7 @@
 <p>On your phone and watch, and in our database at <strong>Supabase</strong> in <strong>Frankfurt, Germany (EU)</strong>. Supabase is a US company; support staff and some sub-processors may access data from outside the EU. This is covered by the EU Standard Contractual Clauses.</p>
 
 <h2 id="keep">How long we keep it</h2>
-<p>While your account exists. After you delete your account we delete your data within 30 days; encrypted backups roll off within a further 8 weeks. A short record that a deletion happened (no personal content) is kept for 3 years. Each app section adds what is specific to that app. The steps are on the <a href="../delete/">delete page</a>.</p>
+<p>While your account exists. After you delete your account we delete your data within 30 days; encrypted backups roll off within a further 8 weeks. Each app section adds what is specific to that app, including anything kept after a deletion. The steps are on the <a href="../delete/">delete page</a>.</p>
 
 <h2 id="rights">Your rights</h2>
 <p>You can see, export, correct and delete your data, withdraw consent, object and ask us to restrict processing. Write to <a href="mailto:deep.beep.studios.contact@gmail.com">deep.beep.studios.contact@gmail.com</a>. We answer within one month. Withdrawing consent does not affect processing before the withdrawal. You can complain to <strong>Datatilsynet</strong> (<a href="https://www.datatilsynet.dk">datatilsynet.dk</a>).</p>
@@ -113,19 +113,19 @@
 
 <section class="app-section" id="lift">
 <h2>Minastic <span>Lift</span></h2>
-<p class="meta"><span>In development, not on Google Play yet</span></p>
+<p class="meta"><span>In testing on Google Play</span></p>
 <p>Minastic Lift is a weightlifting app for an Android phone and a Wear OS watch. This section says what its first version does. We will update it before anything changes.</p>
 
 <h3>What Lift collects and why</h3>
-<table class="stack"><thead><tr><th scope="col">Data</th><th scope="col">Why</th><th scope="col">Legal basis</th></tr></thead><tbody><tr><td data-label="Data">Account: your email address, or your Google account id, email and name</td><td data-label="Why">Sign-in and your account. With email sign-in your password is handled by our sign-in provider (Supabase); we cannot read it.</td><td data-label="Legal basis">Contract (Art. 6(1)(b))</td></tr><tr><td data-label="Data">Workout logs: sets, reps, the weight you added, time or distance, effort ratings, notes you write, workout names and dates</td><td data-label="Why">To log your training, show your history and last time, and set your next targets</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Routines, programs and their rules, custom exercises and machines you add</td><td data-label="Why">To keep your plan and run its rules</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Your gym: its type, its equipment and weight steps</td><td data-label="Why">So the app only suggests what you can load</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Settings: units, rest times, which ratings are on and similar</td><td data-label="Why">To keep the app the way you set it on all your devices</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Your main sport and, for each finished workout, a short summary: date, how hard it was (if you rated it) and whether it loaded your legs lightly, moderately or heavily</td><td data-label="Why">So your other Minastic apps can take your lifting into account</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">The terms you accepted: which version, when and in which app</td><td data-label="Why">To show what you agreed to; one acceptance covers all Minastic apps</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Feedback you send: your text; diagnostics only if you say yes each time</td><td data-label="Why">To answer you and fix problems</td><td data-label="Legal basis">Your consent for diagnostics (Art. 6(1)(a)); the text you write: our interest in answering you (Art. 6(1)(f))</td></tr><tr><td data-label="Data">Crash reports, only if you turn them on. We scrub them of health and personal data.</td><td data-label="Why">To find and fix crashes</td><td data-label="Legal basis">Your consent (Art. 6(1)(a))</td></tr></tbody></table>
+<table class="stack"><thead><tr><th scope="col">Data</th><th scope="col">Why</th><th scope="col">Legal basis</th></tr></thead><tbody><tr><td data-label="Data">Account: your Google account id, email and name</td><td data-label="Why">Sign-in and your account. Lift signs in with Google only, so we never receive a password.</td><td data-label="Legal basis">Contract (Art. 6(1)(b))</td></tr><tr><td data-label="Data">Workout logs: sets, reps, the weight you added, time or distance, effort ratings, notes you write, workout names and dates</td><td data-label="Why">To log your training, show your history and last time, and set your next targets</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Routines, programs and their rules, custom exercises and machines you add</td><td data-label="Why">To keep your plan and run its rules</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Your goals (target weights, reps and dates) and how long you have lifted</td><td data-label="Why">To show your progress toward your goals and to set the app up for you</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Your gym: its name, its type, its equipment and weight steps</td><td data-label="Why">So the app only suggests what you can load</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Your devices: an id the app makes for each phone or watch (not a hardware id), whether it is a phone or a watch, the app and engine version, and when it first and last connected</td><td data-label="Why">To keep each device's changes in order when you sync. The same device id is part of your terms record, your feedback and your crash reports.</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Settings: units, rest times, which ratings are on and similar</td><td data-label="Why">To keep the app the way you set it on all your devices</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Your main sport (if you pick "Another sport", the name you type) and, for each finished workout, a short summary: date, start time and time zone, length in minutes, how hard it was (if you rated it), how many hard sets you did for your lower body, and whether it loaded your legs lightly, moderately or heavily</td><td data-label="Why">So your other Minastic apps can take your lifting into account</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">The terms you accepted: which version, when and in which app</td><td data-label="Why">To show what you agreed to; one acceptance covers all Minastic apps</td><td data-label="Legal basis">Contract</td></tr><tr><td data-label="Data">Feedback you send: your text, with the app's version and the id of the device you sent it from; diagnostics only if you say yes each time (the app version, Android version, phone model, language, and how many changes are waiting to sync)</td><td data-label="Why">To answer you and fix problems</td><td data-label="Legal basis">Your consent for diagnostics (Art. 6(1)(a)); the text you write: our interest in answering you (Art. 6(1)(f))</td></tr><tr><td data-label="Data">Crash reports, only if you turn them on: a report id, the app version, Android version, phone brand and model, the crash's stack trace (code locations and exception names only, never their messages), and when the app started and crashed, with the app version and the id of your device. The phone scrubs each report before it is sent.</td><td data-label="Why">To find and fix crashes</td><td data-label="Legal basis">Your consent (Art. 6(1)(a))</td></tr></tbody></table>
 <p>Lift does not ask about, store or judge pain or injury. If something hurts, its help text only tells you to stop and see a doctor or physiotherapist, and nothing about it is stored. We do not sell data, show ads, or use analytics or tracking, and the app contains no third-party analytics or ads SDK.</p>
 
 <h3>What stays on your phone</h3>
-<p>Your <strong>bodyweight, heart rate and calories</strong> stay on your phone. They are not part of what syncs, and they never reach our servers. They leave the phone only if you export your data and tick that box.</p>
+<p>Your <strong>bodyweight</strong> stays on your phone. Your <strong>heart rate and calories</strong> are shown on your watch during a workout and are not stored or sent. None of them is part of what syncs or of your export file, and none of them reaches our servers.</p>
 <p>The watch starts and logs a workout. It sends everything through your phone and never uploads to us by itself. History, analysis and your profile are on the phone only.</p>
 
 <h3>Lift: how long we keep it</h3>
-<p>While your account exists. In the app you can delete your Lift data, or your whole Minastic account (all apps). We delete it within 30 days, and encrypted backups roll off within a further 8 weeks. A short record that the deletion happened (the account number, what was deleted and when; no content) is kept for 3 years. After a whole-account deletion that number names nobody. Details are on the <a href="../delete/">delete page</a>.</p>
+<p>While your account exists. In the app you can delete your Lift data, or your whole Minastic account (all apps). We delete it within 30 days. We keep no record that a deletion happened. Lift's own data is not in any backup of ours; an encrypted backup of the sign-in details (your email address) rolls off within a further 8 weeks. "Delete my Lift data" keeps your account, your main sport and the record of the terms you accepted, because your other Minastic apps use them. Details are on the <a href="../delete/">delete page</a>.</p>
 
 <h3>Lift: withdrawing consent</h3>
 <p>Crash reports and diagnostics are off until you turn them on. You can turn them off again in Settings.</p>
